@@ -1,0 +1,10 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#07090b;color:#e9ece6;font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;line-height:1.8;overflow-wrap:anywhere}
+header{border-bottom:2px solid #333b42;padding:28px 16px}
+header h1,header p,main{max-width:720px;margin:0 auto}
+header h1{font-size:22px}
+header p,.note{color:#a3aca8;font-size:14px}
+main{padding:8px 16px 48px}
+h2{font-size:18px;color:#c6ff4a;margin:28px 0 4px}
+a{color:#62ead9}
